@@ -1,0 +1,6 @@
+@DomainEvent.EndPoint.Api_HostAddress = http://localhost:5016
+
+GET {{DomainEvent.EndPoint.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
